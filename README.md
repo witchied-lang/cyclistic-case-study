@@ -1,6 +1,8 @@
- Q1# Cyclistic Bike-Share Case Study
+## Cyclistic Bike-Share Case Study
 Google Data Analytics capstone.  I analyzed Divvy Trips 2019 Q1 data (365,069 rides) to understand how casual riders and annual members use Cyclistic bikes differently, and to design a marketing strategy that converts riders into annual members.
+
 ## Business question
+
 The director of marketing believes future success depends on maximizing annual memberships.  How do casual riders and annual members use the bikes differently?
 ## Key findings
 - Members took 341,906 rides (94%) and casual riders took 23,163 (6%).
@@ -10,6 +12,7 @@ The director of marketing believes future success depends on maximizing annual m
 - Members are weekday commuters taking short trips.  Casual riders are weekend tourists taking long leisure rides.
 
 ## Marketing recommendations
+
 1.  Meet casual riders where they already ride - put the membership pitch at lakefront and tourist stations on Saturdays.
 2.  Offer a low-risk way in - a trial month or first-month discount on annual memberships.
 3.  Run a leisure-rider digital campaign Thursday through Saturday showing lakefront and park rides, not commuting.
