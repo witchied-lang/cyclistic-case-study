@@ -1,0 +1,1196 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20262.26.0819.2015                               -->
+<workbook _.fcp.WorkbookFingerprinting.true...author-id='287eb196842fde32d3b7d8e59c7310005c70b2f8853b5b734c8036282f7ef8aa' _.fcp.WorkbookFingerprinting.true...creator-author-id='287eb196842fde32d3b7d8e59c7310005c70b2f8853b5b734c8036282f7ef8aa' _.fcp.WorkbookFingerprinting.true...creator-license-type='free' _.fcp.WorkbookFingerprinting.true...creator-machine-id='15886e3e72e4726f1eb8324e3f2a70eda3bca288fd31684376517c10b6bd4ff3' _.fcp.WorkbookFingerprinting.true...license-type='free' _.fcp.WorkbookFingerprinting.true...machine-id='15886e3e72e4726f1eb8324e3f2a70eda3bca288fd31684376517c10b6bd4ff3' original-version='18.1' source-build='2026.2.2 (20262.26.0819.2015)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <AutoCreateAndUpdateDSDPhoneLayouts />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <WindowsPersistSimpleIdentifiers />
+    <_.fcp.WorkbookFingerprinting.true...WorkbookFingerprinting />
+    <WorksheetBackgroundTransparency />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='Divvy_Trips_2019_Q1 (2019 Divvy Trips info)' inline='true' name='federated.1bvk7181mfggr01au3ad410rt81j' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='2019 Divvy Trips info' name='excel-direct.1npljls0qsthx117mpsly1rleaoj'>
+            <connection class='excel-direct' cleaning='no' compat='no' dataRefreshTime='' filename='C:/Users/witch/OneDrive/Documents/2019 Divvy Trips info.xlsx' interpretationMode='0' password='' server='' validate='no' />
+          </named-connection>
+        </named-connections>
+        <relation connection='excel-direct.1npljls0qsthx117mpsly1rleaoj' name='Divvy_Trips_2019_Q1' table='[Divvy_Trips_2019_Q1$]' type='table'>
+          <columns gridOrigin='A1:R10001:no:A1:R10001:0' header='yes' outcome='2'>
+            <column datatype='integer' name='trip_id' ordinal='0' />
+            <column datatype='datetime' name='start_time' ordinal='1' />
+            <column datatype='datetime' name='end_time' ordinal='2' />
+            <column datatype='integer' name='bikeid' ordinal='3' />
+            <column datatype='integer' name='tripduration' ordinal='4' />
+            <column datatype='integer' name='from_station_id' ordinal='5' />
+            <column datatype='string' name='from_station_name' ordinal='6' />
+            <column datatype='integer' name='to_station_id' ordinal='7' />
+            <column datatype='string' name='to_station_name' ordinal='8' />
+            <column datatype='string' name='usertype' ordinal='9' />
+            <column datatype='string' name='gender' ordinal='10' />
+            <column datatype='integer' name='birthyear' ordinal='11' />
+            <column datatype='datetime' name='ride_length' ordinal='12' />
+            <column datatype='integer' name='day_of_week' ordinal='13' />
+            <column datatype='real' name='F15' ordinal='14' />
+            <column datatype='string' name='F16' ordinal='15' />
+            <column datatype='string' name='F17' ordinal='16' />
+            <column datatype='string' name='F18' ordinal='17' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[Divvy_Trips_2019_Q1]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='integer' name='context'>0</attribute>
+              <attribute datatype='string' name='gridOrigin'>&quot;A1:R10001:no:A1:R10001:0&quot;</attribute>
+              <attribute datatype='boolean' name='header'>true</attribute>
+              <attribute datatype='integer' name='outcome'>2</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>trip_id</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[trip_id]</local-name>
+            <parent-name>[Divvy_Trips_2019_Q1]</parent-name>
+            <remote-alias>trip_id</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Divvy!Trips!2019!Q1_1F329CC344594261826E6C57151C8E7F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>start_time</remote-name>
+            <remote-type>7</remote-type>
+            <local-name>[start_time]</local-name>
+            <parent-name>[Divvy_Trips_2019_Q1]</parent-name>
+            <remote-alias>start_time</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>datetime</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;DATE&quot;</attribute>
+            </attributes>
+            <object-id>[Divvy!Trips!2019!Q1_1F329CC344594261826E6C57151C8E7F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>end_time</remote-name>
+            <remote-type>7</remote-type>
+            <local-name>[end_time]</local-name>
+            <parent-name>[Divvy_Trips_2019_Q1]</parent-name>
+            <remote-alias>end_time</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>datetime</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;DATE&quot;</attribute>
+            </attributes>
+            <object-id>[Divvy!Trips!2019!Q1_1F329CC344594261826E6C57151C8E7F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>bikeid</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[bikeid]</local-name>
+            <parent-name>[Divvy_Trips_2019_Q1]</parent-name>
+            <remote-alias>bikeid</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Divvy!Trips!2019!Q1_1F329CC344594261826E6C57151C8E7F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>tripduration</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[tripduration]</local-name>
+            <parent-name>[Divvy_Trips_2019_Q1]</parent-name>
+            <remote-alias>tripduration</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Divvy!Trips!2019!Q1_1F329CC344594261826E6C57151C8E7F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>from_station_id</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[from_station_id]</local-name>
+            <parent-name>[Divvy_Trips_2019_Q1]</parent-name>
+            <remote-alias>from_station_id</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Divvy!Trips!2019!Q1_1F329CC344594261826E6C57151C8E7F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>from_station_name</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[from_station_name]</local-name>
+            <parent-name>[Divvy_Trips_2019_Q1]</parent-name>
+            <remote-alias>from_station_name</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Divvy!Trips!2019!Q1_1F329CC344594261826E6C57151C8E7F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>to_station_id</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[to_station_id]</local-name>
+            <parent-name>[Divvy_Trips_2019_Q1]</parent-name>
+            <remote-alias>to_station_id</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Divvy!Trips!2019!Q1_1F329CC344594261826E6C57151C8E7F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>to_station_name</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[to_station_name]</local-name>
+            <parent-name>[Divvy_Trips_2019_Q1]</parent-name>
+            <remote-alias>to_station_name</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Divvy!Trips!2019!Q1_1F329CC344594261826E6C57151C8E7F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>usertype</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[usertype]</local-name>
+            <parent-name>[Divvy_Trips_2019_Q1]</parent-name>
+            <remote-alias>usertype</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Divvy!Trips!2019!Q1_1F329CC344594261826E6C57151C8E7F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>gender</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[gender]</local-name>
+            <parent-name>[Divvy_Trips_2019_Q1]</parent-name>
+            <remote-alias>gender</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Divvy!Trips!2019!Q1_1F329CC344594261826E6C57151C8E7F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>birthyear</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[birthyear]</local-name>
+            <parent-name>[Divvy_Trips_2019_Q1]</parent-name>
+            <remote-alias>birthyear</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Divvy!Trips!2019!Q1_1F329CC344594261826E6C57151C8E7F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>ride_length</remote-name>
+            <remote-type>7</remote-type>
+            <local-name>[ride_length]</local-name>
+            <parent-name>[Divvy_Trips_2019_Q1]</parent-name>
+            <remote-alias>ride_length</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>datetime</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;DATE&quot;</attribute>
+            </attributes>
+            <object-id>[Divvy!Trips!2019!Q1_1F329CC344594261826E6C57151C8E7F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>day_of_week</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[day_of_week]</local-name>
+            <parent-name>[Divvy_Trips_2019_Q1]</parent-name>
+            <remote-alias>day_of_week</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Divvy!Trips!2019!Q1_1F329CC344594261826E6C57151C8E7F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>F15</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[F15]</local-name>
+            <parent-name>[Divvy_Trips_2019_Q1]</parent-name>
+            <remote-alias>F15</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Divvy!Trips!2019!Q1_1F329CC344594261826E6C57151C8E7F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>F16</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[F16]</local-name>
+            <parent-name>[Divvy_Trips_2019_Q1]</parent-name>
+            <remote-alias>F16</remote-alias>
+            <ordinal>15</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Divvy!Trips!2019!Q1_1F329CC344594261826E6C57151C8E7F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>F17</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[F17]</local-name>
+            <parent-name>[Divvy_Trips_2019_Q1]</parent-name>
+            <remote-alias>F17</remote-alias>
+            <ordinal>16</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Divvy!Trips!2019!Q1_1F329CC344594261826E6C57151C8E7F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>F18</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[F18]</local-name>
+            <parent-name>[Divvy_Trips_2019_Q1]</parent-name>
+            <remote-alias>F18</remote-alias>
+            <ordinal>17</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Divvy!Trips!2019!Q1_1F329CC344594261826E6C57151C8E7F]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Ride Length (minutes)' datatype='real' name='[Calculation_0586320441466880]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='[tripduration]/60' />
+      </column>
+      <column caption='Divvy_Trips_2019_Q1' datatype='table' name='[__tableau_internal_object_id__].[Divvy!Trips!2019!Q1_1F329CC344594261826E6C57151C8E7F]' role='measure' type='quantitative' />
+      <column caption='Bikeid' datatype='integer' name='[bikeid]' role='measure' type='quantitative' />
+      <column caption='Birthyear' datatype='integer' name='[birthyear]' role='measure' type='quantitative' />
+      <column datatype='integer' name='[day_of_week]' role='dimension' type='ordinal'>
+        <aliases>
+          <alias key='1' value='Sunday' />
+          <alias key='2' value='Monday' />
+          <alias key='3' value='Tuesday' />
+          <alias key='4' value='Wednesday' />
+          <alias key='5' value='Thursday' />
+          <alias key='6' value='Friday' />
+          <alias key='7' value='Saturday' />
+        </aliases>
+      </column>
+      <column caption='End Time' datatype='datetime' name='[end_time]' role='dimension' type='ordinal' />
+      <column caption='From Station Id' datatype='integer' name='[from_station_id]' role='dimension' type='ordinal' />
+      <column caption='From Station Name' datatype='string' name='[from_station_name]' role='dimension' type='nominal' />
+      <column caption='Gender' datatype='string' name='[gender]' role='dimension' type='nominal' />
+      <column caption='Ride Length' datatype='datetime' name='[ride_length]' role='dimension' type='ordinal' />
+      <column caption='Start Time' datatype='datetime' name='[start_time]' role='dimension' type='ordinal' />
+      <column caption='To Station Id' datatype='integer' name='[to_station_id]' role='dimension' type='ordinal' />
+      <column caption='To Station Name' datatype='string' name='[to_station_name]' role='dimension' type='nominal' />
+      <column caption='Trip Id' datatype='integer' name='[trip_id]' role='dimension' type='ordinal' />
+      <column caption='Tripduration' datatype='integer' name='[tripduration]' role='measure' type='quantitative' />
+      <column caption='Usertype' datatype='string' name='[usertype]' role='dimension' type='nominal' />
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-aliased-fields='true' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='Divvy_Trips_2019_Q1' id='Divvy!Trips!2019!Q1_1F329CC344594261826E6C57151C8E7F'>
+            <properties context=''>
+              <relation connection='excel-direct.1npljls0qsthx117mpsly1rleaoj' name='Divvy_Trips_2019_Q1' table='[Divvy_Trips_2019_Q1$]' type='table'>
+                <columns gridOrigin='A1:R10001:no:A1:R10001:0' header='yes' outcome='2'>
+                  <column datatype='integer' name='trip_id' ordinal='0' />
+                  <column datatype='datetime' name='start_time' ordinal='1' />
+                  <column datatype='datetime' name='end_time' ordinal='2' />
+                  <column datatype='integer' name='bikeid' ordinal='3' />
+                  <column datatype='integer' name='tripduration' ordinal='4' />
+                  <column datatype='integer' name='from_station_id' ordinal='5' />
+                  <column datatype='string' name='from_station_name' ordinal='6' />
+                  <column datatype='integer' name='to_station_id' ordinal='7' />
+                  <column datatype='string' name='to_station_name' ordinal='8' />
+                  <column datatype='string' name='usertype' ordinal='9' />
+                  <column datatype='string' name='gender' ordinal='10' />
+                  <column datatype='integer' name='birthyear' ordinal='11' />
+                  <column datatype='datetime' name='ride_length' ordinal='12' />
+                  <column datatype='integer' name='day_of_week' ordinal='13' />
+                  <column datatype='real' name='F15' ordinal='14' />
+                  <column datatype='string' name='F16' ordinal='15' />
+                  <column datatype='string' name='F17' ordinal='16' />
+                  <column datatype='string' name='F18' ordinal='17' />
+                </columns>
+              </relation>
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource inline='true' name='Clipboard_20261206T174539' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='Clipboard_20261206T174539' name='Clipboard_20261206T174539leaf'>
+            <connection class='textscan' directory='C:/Users/witch/OneDrive/Documents/My Tableau Repository/Datasources' filename='Clipboard_20261206T174539.txt' />
+          </named-connection>
+        </named-connections>
+        <relation connection='Clipboard_20261206T174539leaf' name='Clipboard_20261206T174539#txt' table='[Clipboard_20261206T174539#txt]' type='table' />
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Clipboard_20261206T174539' datatype='table' name='[__tableau_internal_object_id__].[Clipboard_20261206T174539]' role='measure' type='quantitative' />
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='Clipboard_20261206T174539' id='Clipboard_20261206T174539'>
+            <properties context=''>
+              <relation connection='Clipboard_20261206T174539leaf' name='Clipboard_20261206T174539#txt' table='[Clipboard_20261206T174539#txt]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='Rides by day of week'>
+      <layout-options>
+        <caption>
+          <formatted-text>
+            <run>Members took 341,906 rides (94%) and casual riders took 23,163 (6%).  Members ride most on weekdays and drop off on weekends, while casual riders peak on Saturday.</run>
+          </formatted-text>
+        </caption>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Divvy_Trips_2019_Q1 (2019 Divvy Trips info)' name='federated.1bvk7181mfggr01au3ad410rt81j' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1bvk7181mfggr01au3ad410rt81j'>
+            <column caption='Divvy_Trips_2019_Q1' datatype='table' name='[__tableau_internal_object_id__].[Divvy!Trips!2019!Q1_1F329CC344594261826E6C57151C8E7F]' role='measure' type='quantitative' />
+            <column-instance column='[__tableau_internal_object_id__].[Divvy!Trips!2019!Q1_1F329CC344594261826E6C57151C8E7F]' derivation='Count' name='[__tableau_internal_object_id__].[cnt:Divvy!Trips!2019!Q1_1F329CC344594261826E6C57151C8E7F:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[ride_length]' derivation='Attribute' name='[attr:ride_length:ok]' pivot='key' type='ordinal' />
+            <column datatype='integer' name='[day_of_week]' role='dimension' type='ordinal'>
+              <aliases>
+                <alias key='1' value='Sunday' />
+                <alias key='2' value='Monday' />
+                <alias key='3' value='Tuesday' />
+                <alias key='4' value='Wednesday' />
+                <alias key='5' value='Thursday' />
+                <alias key='6' value='Friday' />
+                <alias key='7' value='Saturday' />
+              </aliases>
+            </column>
+            <column-instance column='[day_of_week]' derivation='None' name='[none:day_of_week:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[usertype]' derivation='None' name='[none:usertype:nk]' pivot='key' type='nominal' />
+            <column caption='Ride Length' datatype='datetime' name='[ride_length]' role='dimension' type='ordinal' />
+            <column caption='Usertype' datatype='string' name='[usertype]' role='dimension' type='nominal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='field-labels'>
+            <format attr='background-color' value='#ffffff' />
+            <format attr='font-size' value='12' />
+            <format attr='font-weight' value='normal' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.1bvk7181mfggr01au3ad410rt81j].[none:usertype:nk]' />
+              <tooltip column='[federated.1bvk7181mfggr01au3ad410rt81j].[attr:ride_length:ok]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='false' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1bvk7181mfggr01au3ad410rt81j].[__tableau_internal_object_id__].[cnt:Divvy!Trips!2019!Q1_1F329CC344594261826E6C57151C8E7F:qk]</rows>
+        <cols>[federated.1bvk7181mfggr01au3ad410rt81j].[none:day_of_week:ok]</cols>
+      </table>
+      <simple-id uuid='{ECEC7AA2-3BDA-4F42-A22F-5728D9B801BC}' />
+    </worksheet>
+    <worksheet name='Sheet 2'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Divvy_Trips_2019_Q1 (2019 Divvy Trips info)' name='federated.1bvk7181mfggr01au3ad410rt81j' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1bvk7181mfggr01au3ad410rt81j'>
+            <column caption='Ride Length (minutes)' datatype='real' name='[Calculation_0586320441466880]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='[tripduration]/60' />
+            </column>
+            <column-instance column='[Calculation_0586320441466880]' derivation='Avg' name='[avg:Calculation_0586320441466880:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[usertype]' derivation='None' name='[none:usertype:nk]' pivot='key' type='nominal' />
+            <column caption='Tripduration' datatype='integer' name='[tripduration]' role='measure' type='quantitative' />
+            <column caption='Usertype' datatype='string' name='[usertype]' role='dimension' type='nominal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane id='2' selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+          </pane>
+        </panes>
+        <rows>[federated.1bvk7181mfggr01au3ad410rt81j].[avg:Calculation_0586320441466880:qk]</rows>
+        <cols>[federated.1bvk7181mfggr01au3ad410rt81j].[none:usertype:nk]</cols>
+      </table>
+      <simple-id uuid='{EF210F21-A285-41E4-BFCC-AC63C45088B9}' />
+    </worksheet>
+    <worksheet name='Sheet 3'>
+      <table>
+        <view>
+          <datasources>
+            <datasource name='Clipboard_20261206T174539' />
+          </datasources>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{23AB8050-197E-4D1F-A458-6F8F59C39554}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='Dashboard 1'>
+      <style />
+      <size maxheight='800' maxwidth='1000' minheight='800' minwidth='1000' />
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='98000' id='7' param='horz' type-v2='layout-flow' w='98400' x='800' y='1000'>
+            <zone h='98000' id='5' type-v2='layout-basic' w='82400' x='800' y='1000'>
+              <zone h='98000' id='3' name='Rides by day of week' show-title='false' w='41200' x='800' y='1000'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='0' />
+                  <format attr='padding' value='0' />
+                </zone-style>
+              </zone>
+              <zone h='98000' id='12' name='Sheet 2' show-title='false' w='41200' x='42000' y='1000'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='78' />
+                </zone-style>
+              </zone>
+            </zone>
+            <zone fixed-size='160' h='98000' id='6' is-fixed='true' param='vert' type-v2='layout-flow' w='16000' x='83200' y='1000'>
+              <zone h='9000' id='8' name='Rides by day of week' pane-specification-id='0' param='[federated.1bvk7181mfggr01au3ad410rt81j].[none:usertype:nk]' type-v2='color' w='16000' x='83200' y='1000'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+            </zone>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+        <zone forceUpdate='true' h='10500' id='9' type-v2='text' w='100300' x='-100' y='98500'>
+          <formatted-text>
+            <run>Members took 341,906 rides (94%) and casual rides took 23,163 (6%).  Members ride most on weekdays and drop off on weekends, while casual riders peak on Saturday. Casual riders average 62 minutes per ride, while members average 14 minutes.</run>
+          </formatted-text>
+        </zone>
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='750' minheight='750' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='20' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='98000' id='19' param='vert' type-v2='layout-flow' w='98400' x='800' y='1000'>
+                <zone fixed-size='280' h='98000' id='3' is-fixed='true' name='Rides by day of week' show-title='false' w='41200' x='800' y='1000'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='9000' id='8' name='Rides by day of week' pane-specification-id='0' param='[federated.1bvk7181mfggr01au3ad410rt81j].[none:usertype:nk]' type-v2='color' w='16000' x='83200' y='1000'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='98000' id='12' is-fixed='true' name='Sheet 2' show-title='false' w='41200' x='42000' y='1000'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone forceUpdate='true' h='10500' id='9' type-v2='text' w='100300' x='-100' y='98500'>
+                  <formatted-text>
+                    <run>Members took 341,906 rides (94%) and casual rides took 23,163 (6%).  Members ride most on weekdays and drop off on weekends, while casual riders peak on Saturday. Casual riders average 62 minutes per ride, while members average 14 minutes.</run>
+                  </formatted-text>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{4726C493-7AAD-490B-B650-3AF7CE983E15}' />
+    </dashboard>
+    <dashboard name='Story 1' type='storyboard'>
+      <style>
+        <style-rule element='story-point-caption'>
+          <format attr='width' value='228' />
+        </style-rule>
+      </style>
+      <size maxheight='964' maxwidth='1016' minheight='964' minwidth='1016' />
+      <zones>
+        <zone h='100000' id='2' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='98340' id='1' param='vert' removable='false' type-v2='layout-flow' w='98426' x='787' y='830'>
+            <zone h='4357' id='3' type-v2='title' w='98426' x='787' y='830' />
+            <zone h='10477' id='4' is-fixed='true' paired-zone-id='5' removable='false' type-v2='flipboard-nav' w='98426' x='787' y='5187' />
+            <zone h='83506' id='5' paired-zone-id='4' removable='false' type-v2='flipboard' w='98426' x='787' y='15664'>
+              <flipboard active-id='4' nav-type='caption' show-nav-arrows='true'>
+                <story-points>
+                  <story-point caption='Rides by day of week' captured-sheet='Dashboard 1' id='1' />
+                  <story-point captured-sheet='Dashboard 1' id='2' />
+                  <story-point captured-sheet='Dashboard 1' id='3' />
+                  <story-point captured-sheet='Dashboard 1' id='4' />
+                </story-points>
+              </flipboard>
+            </zone>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+      </zones>
+      <simple-id uuid='{E79B737A-CB03-47DB-B7EA-090185D931E5}' />
+    </dashboard>
+    <dashboard name='Story 2' type='storyboard'>
+      <style />
+      <size maxheight='964' maxwidth='1016' minheight='964' minwidth='1016' />
+      <zones>
+        <zone h='100000' id='2' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='98340' id='1' param='vert' removable='false' type-v2='layout-flow' w='98426' x='787' y='830'>
+            <zone h='4357' id='3' type-v2='title' w='98426' x='787' y='830' />
+            <zone h='10477' id='4' is-fixed='true' paired-zone-id='5' removable='false' type-v2='flipboard-nav' w='98426' x='787' y='5187' />
+            <zone h='83506' id='5' paired-zone-id='4' removable='false' type-v2='flipboard' w='98426' x='787' y='15664'>
+              <flipboard active-id='1' nav-type='caption' show-nav-arrows='true'>
+                <story-points>
+                  <story-point captured-sheet='' id='1' />
+                </story-points>
+              </flipboard>
+            </zone>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+      </zones>
+      <simple-id uuid='{52256236-0A54-440E-BEC0-CF6E71A55EDA}' />
+    </dashboard>
+  </dashboards>
+  <windows saved-dpi-scale-factor='1.25' source-height='37'>
+    <window class='worksheet' name='Rides by day of week'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.1bvk7181mfggr01au3ad410rt81j].[none:usertype:nk]' type='color' />
+          </strip>
+        </edge>
+        <edge name='bottom'>
+          <strip size='91'>
+            <card type='caption' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+        <highlight>
+          <color-one-way>
+            <field>[federated.1bvk7181mfggr01au3ad410rt81j].[none:day_of_week:qk]</field>
+            <field>[federated.1bvk7181mfggr01au3ad410rt81j].[none:usertype:nk]</field>
+            <field>[federated.1bvk7181mfggr01au3ad410rt81j].[yr:ride_length:ok]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{F5421F40-30EF-4467-AFD1-061588CC31B8}' />
+    </window>
+    <window class='dashboard' name='Story 1'>
+      <viewpoints />
+      <active id='-1' />
+      <simple-id uuid='{D89487A9-4DEC-4B0E-9632-27360824B139}' />
+    </window>
+    <window class='worksheet' name='Sheet 2'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+        <highlight>
+          <color-one-way>
+            <field>[federated.1bvk7181mfggr01au3ad410rt81j].[none:usertype:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{548B5D81-B1FD-46C0-8CD6-4C9DEC46D382}' />
+    </window>
+    <window class='dashboard' name='Story 2'>
+      <viewpoints />
+      <active id='-1' />
+      <simple-id uuid='{B2463475-BDF2-47B5-90C0-984EC29A3F26}' />
+    </window>
+    <window class='dashboard' maximized='true' name='Dashboard 1'>
+      <viewpoints>
+        <viewpoint name='Rides by day of week'>
+          <zoom type='entire-view' />
+          <highlight>
+            <color-one-way>
+              <field>[federated.1bvk7181mfggr01au3ad410rt81j].[none:usertype:nk]</field>
+            </color-one-way>
+          </highlight>
+        </viewpoint>
+        <viewpoint name='Sheet 2'>
+          <zoom type='entire-view' />
+        </viewpoint>
+      </viewpoints>
+      <active id='-1' />
+      <simple-id uuid='{98517C61-DCC3-4087-A944-AA99B4A55B1C}' />
+    </window>
+    <window class='worksheet' name='Sheet 3'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{399D55B4-1E92-4ABD-97BF-8FC1B67D2644}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='192' name='Dashboard 1' width='192'>
+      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
+    </thumbnail>
+    <thumbnail height='192' name='Rides by day of week' width='192'>
+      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
+    </thumbnail>
+    <thumbnail height='192' name='Sheet 2' width='192'>
+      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
+      bLR0hgAAAABJRU5ErkJggg==
+    </thumbnail>
+    <thumbnail height='192' name='Story 1' width='192'>
+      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
+    </thumbnail>
+  </thumbnails>
+</workbook>
